@@ -2,4 +2,4 @@
 __pycache__/
 
 .rasa/
-models/*.tar.gz
+models/
