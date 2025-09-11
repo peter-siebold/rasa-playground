@@ -4,6 +4,10 @@ intents:
   - greet
   - goodbye
   - thank
+  - order_pizza
+
+entities:
+  - food
 
 responses:
   utter_greet:
@@ -14,6 +18,12 @@ responses:
 
   utter_thank:
   - text: "You're welcome!"
+
+  utter_order_pizza:
+  - text: "Your pizza will be delivered soon."
+
+actions:
+  - action_extract_food_entity
 
 session_config:
   session_expiration_time: 60

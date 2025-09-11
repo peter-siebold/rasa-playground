@@ -40,3 +40,10 @@ nlu:
     - thank you so much
     - thanks a bunch
     - thank you kindly
+
+- intent: order_pizza
+  examples: |
+    - I want to order a [pizza](food)
+    - Can I get a [pizza](food)
+    - I would like to order a [pizza](food)
+    - Let's order a [pizza](food)
