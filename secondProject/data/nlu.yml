@@ -47,3 +47,19 @@ nlu:
     - Can I get a [pizza](food)
     - I would like to order a [pizza](food)
     - Let's order a [pizza](food)
+
+- intent: order_food
+  examples: |
+    - I want to order some food
+    - Can I get some food
+    - I would like to order food
+    - Let's order food
+
+
+- intent: inform_food
+  examples: |
+    - [steak](food)
+    - [sushi](food)
+    - [burger](food)
+    - [salad](food)
+    - [pasta](food)
