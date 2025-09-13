@@ -45,6 +45,19 @@ nlu:
     - What's the amount in my [savings](account_type) account?
     - Can you show me the balance of my [credit card](account_type) account?
 
+- intent: my_account
+  examples: |
+    - This is my account number [1234567891](account_number)
+    - My account number is [8765432132](account_number)
+    - Account number [1122334455](account_number)
+    - The account number is [4433221199](account_number)
+    - I have account number [5678901234](account_number)
+    - Here is my account number [2109876521](account_number)
+
+- regex: account_number
+  examples: |
+    - \d{10}
+
 - synonym: savings
   examples: |
     - savings account

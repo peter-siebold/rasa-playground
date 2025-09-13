@@ -9,4 +9,8 @@ stories:
   - intent: check_balance
     entities:
       - account_type: savings
+  - action: utter_ask_account_number
+  - intent: my_account
+    entities:
+      - account_number: "1234567891"
   - action: utter_check_balance

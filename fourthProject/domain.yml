@@ -4,9 +4,11 @@ intents:
   - greet
   - goodbye
   - check_balance
+  - my_account
 
 entities:
   - account_type
+  - account_number
 
 responses:
   utter_greet:
@@ -14,6 +16,9 @@ responses:
 
   utter_goodbye:
   - text: "Bye"
+
+  utter_ask_account_number:
+  - text: "Can you please provide your account number?"
 
   utter_check_balance:
   - text: "Your account balance is $1,234.56."
