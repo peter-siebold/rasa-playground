@@ -14,13 +14,19 @@ class ActionGetWeather(Action):
             tracker: Tracker,
             domain: Dict[Text, Any]) -> List[Dict[Text, Any]]:
         
-        city = tracker.latest_message["text"]
-        weather_data = self.get_weather(city)
+        # city = tracker.latest_message["text"]
+        # weather_data = self.get_weather(city)
+        city_slot = next(tracker.get_latest_entity_values("city"), None)
+        city = tracker.get_slot("city") or city_slot
 
-        if weather_data:
-            response = f"The weather in {weather_data['name']} is {weather_data['main']['temp']}°C. with {weather_data['weather'][0]['description']}."
+        if city:
+            weather_data = self.get_weather(city)
+            if weather_data:
+                response = f"The weather in {weather_data['name']} is {weather_data['main']['temp']}°C. with {weather_data['weather'][0]['description']}."
+            else:
+                response = f"Sorry, I couldn't fetch the weather for {city}."
         else:
-            response = f"Sorry, I couldn't fetch the weather for {city}."
+            response = "Please provide a city to get the weather information."
 
         dispatcher.utter_message(text=response)
 
