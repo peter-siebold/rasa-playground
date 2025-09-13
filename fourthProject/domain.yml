@@ -3,7 +3,10 @@ version: "3.1"
 intents:
   - greet
   - goodbye
+  - check_balance
 
+entities:
+  - account_type
 
 responses:
   utter_greet:
@@ -11,6 +14,9 @@ responses:
 
   utter_goodbye:
   - text: "Bye"
+
+  utter_check_balance:
+  - text: "Your account balance is $1,234.56."
 
 
 session_config:

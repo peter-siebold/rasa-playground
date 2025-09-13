@@ -29,3 +29,53 @@ nlu:
     - see you around
     - bye bye
     - see you later
+
+- intent: check_balance
+  examples: |
+    - What is my [savings](account_type) account balance?
+    - How much money do I have in my [savings](account_type) account?
+    - Show me the balance of my [credit card](account_type) account.
+    - Can you tell me the balance of my [credit card](account_type) account?
+    - I want to know the balance of my [savings](account_type) account.
+    - What's the current balance of my [checking](account_type) account?
+    - Please provide the balance for my [savings](account_type) account.
+    - I'd like to check the balance of my [credit card](account_type) account.
+    - How much is in my [checking](account_type) account?
+    - Give me the balance of my [checking](account_type) account.
+    - What's the amount in my [savings](account_type) account?
+    - Can you show me the balance of my [credit card](account_type) account?
+
+- synonym: savings
+  examples: |
+    - savings account
+    - saving account
+    - my savings
+    - savings
+    - saving
+    - my saving
+    - my savings account
+
+- synonym: credit card
+  examples: |
+    - credit card account
+    - credit account
+    - my credit card
+    - credit card
+    - credit
+    - card
+    - my credit
+    - my credit card account
+
+- synonym: checking
+  examples: |
+    - checking account
+    - check account
+    - my checking
+    - checking
+    - check
+    - my check
+    - my checking account
+    - current account
+    - my current account
+    - current
+    - my current

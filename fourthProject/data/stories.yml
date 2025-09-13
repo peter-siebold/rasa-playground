@@ -6,3 +6,7 @@ stories:
   steps:
   - intent: greet
   - action: utter_greet
+  - intent: check_balance
+    entities:
+      - account_type: savings
+  - action: utter_check_balance
