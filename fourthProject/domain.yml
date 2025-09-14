@@ -5,10 +5,12 @@ intents:
   - goodbye
   - check_balance
   - my_account
+  - my_country
 
 entities:
   - account_type
   - account_number
+  - country_name
 
 responses:
   utter_greet:
@@ -19,6 +21,9 @@ responses:
 
   utter_ask_account_number:
   - text: "Can you please provide your account number?"
+
+  utter_ask_country:
+  - text: "Which country are you located in?"
 
   utter_check_balance:
   - text: "Your account balance is $1,234.56."

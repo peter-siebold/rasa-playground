@@ -13,4 +13,8 @@ stories:
   - intent: my_account
     entities:
       - account_number: "1234567891"
+  - action: utter_ask_country
+  - intent: my_country
+    entities:
+      - country_name: Germany
   - action: utter_check_balance

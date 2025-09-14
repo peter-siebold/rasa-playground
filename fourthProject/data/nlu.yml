@@ -92,3 +92,35 @@ nlu:
     - my current account
     - current
     - my current
+
+- intent: my_country
+  examples: |
+    - I am from [Germany](country_name)
+    - My country is [USA](country_name)
+    - I live in [Canada](country_name)
+    - I come from [Australia](country_name)
+    - [India](country_name) is my country
+
+- lookup: country_name
+  examples: |
+    - Germany
+    - USA
+    - Canada
+    - Australia
+    - India
+    - UK
+    - France
+    - Italy
+    - Spain
+    - Brazil
+    - Mexico
+    - Japan
+    - China
+    - Russia
+    - South Africa
+    - New Zealand
+    - Argentina
+    - Chile
+    - Colombia
+    - Peru
+    - Venezuela
