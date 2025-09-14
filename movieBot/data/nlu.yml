@@ -47,3 +47,35 @@ nlu:
     - Any [sci-fi](genre) movie recommendations?
     - Recommend some [thriller](genre) movies
     - I'm looking for a [fantasy](genre) movie to watch
+    - Can you suggest some [documentary](genre) films?
+    - I want to see a [mystery](genre) movie
+    - What are the best [animation](genre) movies?
+    - Suggest some [adventure](genre) movies for me
+    - I'm interested in watching a [biography](genre) movie
+    - Can you recommend some [crime](genre) movies?
+    - I want to watch a [family](genre) movie
+    - Any good [musical](genre) movie suggestions?
+    - Recommend some [war](genre) movies
+    - I'm in the mood for a [western](genre) movie
+    - [historical](genre) movie recommendations, please
+    - Can you suggest some [sports](genre) movies?
+    - I want to see a [film-noir](genre) movie
+    - What are some good [short](genre) films?
+    - [indie](genre) movie recommendations?
+    - Suggest me some [romantic comedy](genre) movies
+    - I'm looking for a [superhero](genre) movie to watch
+    - Can you recommend some [disaster](genre) movies?
+    - I want to watch a [zombie](genre) movie
+    - Any good [psychological thriller](genre) movie suggestions?
+    - Recommend some [cyberpunk](genre) movies
+    - I'm in the mood for a [noir](genre) movie
+    - [slasher](genre) movie recommendations, please
+    - [cult](genre) movie recommendations?
+    - [epic](genre) movies
+    - satire](genre) movie to watch
+    - [parody](genre) movie suggestions?
+    - [road movie](genre) recommendations
+
+- regex: \[(\w+)\]\(genre\)
+  examples: |
+    - [$1](genre) movies
