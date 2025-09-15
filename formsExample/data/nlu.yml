@@ -89,3 +89,26 @@ nlu:
     - are you a human?
     - am I talking to a bot?
     - am I talking to a human?
+
+
+- intent: greet2
+  examples: |
+    - hey
+    - hello
+    - hi
+
+- intent: my_name
+  examples: |
+    - my name is [Parwiz](name)
+    - my name is [John](name)
+    - [Parwiz](name) is my name
+    - you can call me [Parwiz](name)
+
+
+- intent: mobile_number
+  examples: |
+    - my number is [0748943493](number)
+    - [0748943493](number) is my number
+    - my number is [0748943493](number)
+    - my mobile number is [0748943493](number)
+
