@@ -6,9 +6,8 @@ stories:
   steps:
   - intent: greet
   - action: utter_greet
-  - intent: order_pizza
-  - action: utter_ask_order
-
+  - intent: order_food
+  - action: utter_order
 
 - story: sad path 1
   steps:
