@@ -89,3 +89,11 @@ nlu:
     - are you a human?
     - am I talking to a bot?
     - am I talking to a human?
+
+- intent: order_pizza
+  examples: |
+    - I want to order a pizza
+    - Can I order a pizza?
+    - I would like to order a pizza
+    - I'd like to order a pizza
+    - Order a pizza
