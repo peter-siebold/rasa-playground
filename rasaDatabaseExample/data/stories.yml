@@ -6,8 +6,16 @@ stories:
   steps:
   - intent: greet
   - action: utter_greet
-  - intent: mood_great
-  - action: utter_happy
+  - intent: provide_details
+  - action: utter_ask_name
+  - intent: provide_name
+    entities:
+      - name: "John Doe"
+  - action: utter_ask_email
+  - intent: provide_email
+    entities:
+      - email: "john@doe.net"
+  - action: utter_thanks
 
 - story: sad path 1
   steps:

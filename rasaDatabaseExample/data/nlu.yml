@@ -89,3 +89,33 @@ nlu:
     - are you a human?
     - am I talking to a bot?
     - am I talking to a human?
+
+- intent: provide_details
+  examples: |
+    - I want to provide my details
+    - I want to give you my details
+    - I want to share my details
+    - I want to share some information
+    - I want to provide some information
+    - Can I give you my details
+    - Can I share my details
+
+- intent: provide_name
+  examples: |
+    - [John](name)
+    - [Mary](name)
+    - [Alice](name)
+    - [Bob](name)
+    - [Charlie](name)
+    - [David](name)
+    - [Eve](name)
+    - [Frank](name)
+    - [Grace](name)
+
+- intent: provide_email
+  examples: |
+    - [john@example.com](email)
+    - [mary@testdomain.com](email)
+    - [alice@tesxt.net](email)
+    - [bob@generic.dev](email)
+    - [eve@research.edu](email)
