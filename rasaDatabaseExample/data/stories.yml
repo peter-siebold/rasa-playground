@@ -17,6 +17,12 @@ stories:
       - email: "john@doe.net"
   - action: action_save_data
 
+- story: showing all data
+  steps:
+  - intent: show_all_data
+  - action: action_show_all_data
+
+
 - story: sad path 1
   steps:
   - intent: greet

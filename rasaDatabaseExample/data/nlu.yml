@@ -119,3 +119,14 @@ nlu:
     - [alice@tesxt.net](email)
     - [bob@generic.dev](email)
     - [eve@research.edu](email)
+
+- intent: show_all_data
+  examples: |
+    - show me all data
+    - show all data
+    - display all data
+    - display me all data
+    - I want to see all data
+    - I want to show all data
+    - can you show me all data
+    - can you display all data

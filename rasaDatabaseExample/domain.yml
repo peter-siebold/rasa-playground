@@ -11,6 +11,7 @@ intents:
   - provide_details
   - provide_name
   - provide_email
+  - show_all_data
 
 entities:
   - name
@@ -60,6 +61,7 @@ responses:
 
 actions:
   - action_save_data
+  - action_show_all_data
 
 session_config:
   session_expiration_time: 60
