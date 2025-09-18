@@ -58,6 +58,9 @@ responses:
   utter_thanks:
   - text: "Thank you. Your Name: {name}, Email: {email} has been recorded."
 
+actions:
+  - action_save_data
+
 session_config:
   session_expiration_time: 60
   carry_over_slots_to_new_session: true

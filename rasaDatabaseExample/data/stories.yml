@@ -15,7 +15,7 @@ stories:
   - intent: provide_email
     entities:
       - email: "john@doe.net"
-  - action: utter_thanks
+  - action: action_save_data
 
 - story: sad path 1
   steps:
