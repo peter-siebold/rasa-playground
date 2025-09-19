@@ -7,7 +7,45 @@ intents:
   - deny
   - mood_great
   - mood_unhappy
+  - inform_name
+  - inform_date
+  - inform_time
+  - ask_about_services
   - bot_challenge
+
+entities:
+  - name
+  - date
+  - time
+
+slots:
+  name:
+    type: text
+    influence_conversation: false
+    mappings:
+      - type: from_entity
+        entity: name
+
+  date:
+    type: text
+    influence_conversation: false
+    mappings:
+      - type: from_entity
+        entity: date
+
+  time:
+    type: text
+    influence_conversation: false
+    mappings:
+      - type: from_entity
+        entity: time
+
+forms:
+  appointment_form:
+    required_slots:
+      - name
+      - date
+      - time
 
 responses:
   utter_greet:
@@ -26,8 +64,26 @@ responses:
   utter_goodbye:
   - text: "Bye"
 
+  utter_ask_name:
+    - text: "What is your name ?"
+
+  utter_ask_date:
+    - text: "What date would you like to book ?"
+
+  utter_ask_time:
+    - text: "What time do you prefer"
+
+  utter_action_info:
+    - text: "Thanks, your information is saved"
+
   utter_iamabot:
   - text: "I am a bot, powered by Rasa."
+
+
+actions:
+  - action_say_info
+  - action_provide_services_info
+  - validate_appointment_form
 
 session_config:
   session_expiration_time: 60

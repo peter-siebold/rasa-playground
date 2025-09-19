@@ -82,6 +82,37 @@ nlu:
     - extremly sad
     - so saad
     - so sad
+    
+
+- intent: inform_name
+  examples: |
+    - My name is [John](name)
+    - I am [Tom](name)
+    - It's [Bob](name)
+    - You can call me [Bob](name)
+
+- intent: inform_date
+  examples: |
+    - I want to book it for [2024-10-30](date)
+    - How about [2024-11-12](date)?
+    - Can we do it on [2024-11-02](date)?
+    - I prefer [2024-10-02](date)
+
+- intent: inform_time
+  examples: |
+    - I am available at [10 AM](time)
+    - Let's meet at [3 PM](time)
+    - Can we do it at [5 PM](time)?
+    - I would like to come in [2 AM](time)
+    
+
+- intent: ask_about_services
+  examples: |
+    - Can you tell me about your services?
+    - What services do you offer?
+    - I want to know your services.
+    - Do you provide any services?
+
 
 - intent: bot_challenge
   examples: |

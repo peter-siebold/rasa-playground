@@ -2,12 +2,43 @@ version: "3.1"
 
 rules:
 
-- rule: Say goodbye anytime the user says goodbye
-  steps:
-  - intent: goodbye
-  - action: utter_goodbye
+  - rule: Say goodbye anytime the user says goodbye
+    steps:
+    - intent: goodbye
+    - action: utter_goodbye
 
-- rule: Say 'I am a bot' anytime the user challenges
-  steps:
-  - intent: bot_challenge
-  - action: utter_iamabot
+  - rule: Say 'I am a bot' anytime the user challenges
+    steps:
+    - intent: bot_challenge
+    - action: utter_iamabot
+
+
+  - rule: Activate appointment form on request
+    steps:
+    - intent: greet
+    - action: appointment_form
+    - active_loop: appointment_form
+
+
+  - rule: Submit appointment form
+    condition:
+      - active_loop: appointment_form
+    steps:
+      - action: appointment_form
+      - active_loop: null
+      - slot_was_set:
+          - requested_slot: null
+      - action: action_say_info
+
+
+  - rule: Handle interruption while form is active
+    condition:
+      - active_loop: appointment_form
+    steps:
+      - intent: ask_about_services  # This is the intent you should define for the service inquiry
+      - action: action_provide_services_info
+      - action: appointment_form  # Continue with the form after addressing the user's query
+
+
+
+

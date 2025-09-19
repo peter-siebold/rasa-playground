@@ -99,10 +99,10 @@ nlu:
 
 - intent: my_name
   examples: |
-    - my name is [Parwiz](name)
+    - my name is [Bob](name)
     - my name is [John](name)
-    - [Parwiz](name) is my name
-    - you can call me [Parwiz](name)
+    - [Bob](name) is my name
+    - you can call me [Bob](name)
 
 
 - intent: mobile_number
