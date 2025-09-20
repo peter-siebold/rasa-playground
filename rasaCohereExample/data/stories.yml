@@ -2,6 +2,17 @@ version: "3.1"
 
 stories:
 
+- story: summarize text
+  steps:
+  - intent: ask_for_summary
+  - action: action_summarize_text
+
+- story: generate text
+  steps:
+  - intent: ask_for_text_generation
+  - action: action_generate_text
+
+
 - story: happy path
   steps:
   - intent: greet

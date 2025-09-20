@@ -17,6 +17,22 @@ nlu:
     - goodevening
     - good afternoon
 
+- intent: ask_for_text_generation
+  examples: |
+    - Can you generate some text about the environment?
+    - Tell me a story about a robot.
+    - Write a poem about the ocean.
+    - Generate a text about space exploration.
+
+
+- intent: ask_for_summary
+  examples: |
+    - Can you summarize this article for me?
+    - Give me a summary of this text.
+    - Summarize this paragraph.
+    - Can you provide a short version of this content?
+
+
 - intent: goodbye
   examples: |
     - cu
